@@ -4,6 +4,16 @@
 
 Real-time threat detection, port & credential scanning, and auto-generated compliance reports — via a one-line SDK integration.
 
+## Portfolio Status
+
+**✅ Built** — this repository is the working implementation for the
+[DevGuard — Security Monitoring SaaS for Developers](https://github.com/malikatemz/reimagined-octo-eureka/blob/main/ideas/consumer-lifestyle/devguard-security-monitoring.md)
+opportunity in the [AI SaaS Portfolio](https://github.com/malikatemz/reimagined-octo-eureka).
+
+**Verification (23 Nov 2026):** working full-stack implementation with FastAPI backend, Node SDK, auth, billing, webhooks, anomaly detection, credential-leak detection, AI alert triage, and compliance reporting; verified in the portfolio audit.
+
+---
+
 ## Features
 
 - **Real-time API monitoring** — captures all requests, detects anomalies via Z-score analysis
